@@ -1,0 +1,13 @@
+{% extends 'layouts/base_layout.html' %} 
+{% block content %}
+    <h1>Nth Route Search Result</h1>
+    {% if error %}
+        <p style="color: red;">{{error}}</p>
+    {% endif %}
+    <ul>
+        {% if data %}
+            <li>Nth Node: <strong>{{data.child}}</strong></li>
+            <li>Position: <strong>{{data.position}}</strong></li>
+        {% endif %}
+    </ul>
+{% endblock %}

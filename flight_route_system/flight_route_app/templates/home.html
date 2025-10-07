@@ -1,0 +1,17 @@
+{% extends 'layouts/base_layout.html' %}
+{% block content %}
+    {% if is_shortest %}
+        <h1 style="color: darkblue;">Shortest Distance</h1>
+    {% else %}
+        <h1 style="color: darkblue;">Longest Distance</h1>
+    {% endif %}
+    <ul>
+        {% if distance and position %}
+            <li>Total Distance: {{distance}} km</li>
+            <li>Position: {{position}}</li>
+        {% else %}
+            <li>Total Distance: 0 km</li>
+            <li>Position: Nil</li>
+        {% endif %}
+    </ul>
+{% endblock %}
